@@ -26,6 +26,8 @@
 
 ## Recent Projects
 
+- 🐆 **[speedo](https://github.com/nocoo/speedo)** - Local-first dual-track ASR evaluation, statistical comparison and audio diagnostic workbench
+- 🦊 **[roso](https://github.com/nocoo/roso)** - Local-first personal meeting intelligence workspace with dual-track transcription, timeline and plugins
 - 🐿️ **[squirrel](https://github.com/nocoo/squirrel)** - Personal API key and token vault MCP server on Cloudflare Workers with OAuth 2.1 and Bot Bearer Tokens
 - 📮 **[ag-cli](https://github.com/nocoo/ag-cli)** - Dispatch tasks to local Antigravity sessions from any CLI bot
 - 📅 **[hackernews-on-this-day](https://github.com/nocoo/hackernews-on-this-day)** - Explore Hacker News stories from the same day in past years
@@ -116,7 +118,6 @@
 - 🔌 **[base-mcp](https://github.com/nocoo/base-mcp)** - MCP Server development framework with OAuth 2.1 and Streamable HTTP
 - 🤖 **[next-ai](https://github.com/nocoo/next-ai)** - Multi-provider AI integration for Next.js and Vite
 - 🗂️ **[infospace](https://github.com/nocoo/infospace)** - Native SwiftUI workspace SDK with resizable grids and customizable information panels
-- 🔀 **[workflow-sdk](https://github.com/nocoo/workflow-sdk)** - TypeScript Workflow & Agent SDK with dual kernels: Antigravity (primary) and pure-TS Vercel AI SDK
 
 ## Skills & MCP Servers
 
