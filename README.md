@@ -26,6 +26,8 @@
 
 ## Recent Projects
 
+- 🥝 **[kiwy](https://github.com/nocoo/kiwy)** - Local-first self-hosted STT & TTS model management platform and OpenAI-compatible loopback gateway
+- 🐦 **[larky](https://github.com/nocoo/larky)** - Universal Azure AI Identity-Translating Gateway
 - 🐆 **[speedo](https://github.com/nocoo/speedo)** - Local-first dual-track ASR evaluation, statistical comparison and audio diagnostic workbench
 - 🦊 **[roso](https://github.com/nocoo/roso)** - Local-first personal meeting intelligence workspace with dual-track transcription, timeline and plugins
 - 🐿️ **[squirrel](https://github.com/nocoo/squirrel)** - Personal API key and token vault MCP server on Cloudflare Workers with OAuth 2.1 and Bot Bearer Tokens
