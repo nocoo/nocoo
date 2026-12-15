@@ -17,15 +17,11 @@ git diff -- README.md AGENTS.md Retrospective.md
 
 ## Invariants
 
-- **Factual content only**: keep badges, descriptions, and links accurate; verify facts against each source repository and never invent statistics, unpublished repos, or capabilities.
-- **Layout & `hexly.ai` sync**: preserve unrelated entries, established project groups, and `<!-- BLOG-POST-LIST:START/END -->` markers; sync `hexly.ai` per `system1-github-profile`.
-- **Public privacy boundary**: never commit credentials, secrets, or private project content; absence of dependencies does not exempt public Markdown from secret review.
-- **No automated gates**: no CI, test runner, or Git hooks are installed (`manual` diff/render review; secret scanning is `planned`); never claim automated enforcement.
+- **Factual content only**: verify badges, descriptions, and links against source repos; never invent stats, unpublished repos, or capabilities.
+- **Layout & `hexly.ai` sync**: preserve unrelated entries, groups, and `<!-- BLOG-POST-LIST:START/END -->` markers; sync per `system1-github-profile`.
+- **Public privacy**: never commit credentials, secrets, or private content; review public Markdown for secrets even without dependencies.
+- **No automated gates**: no CI, test runner, or Git hooks installed (`manual` diff/render review); never claim automated enforcement.
 - **Documentation-only scope**: do not add Cloudflare resources, databases, package tooling, or test frameworks to this repository.
-- **Canonical skill vs. local `skills/`**: profile rules live in `nocoo/system` (`system1-github-profile`); local `skills/` still exists only as a legacy pointer stub and is not authoritative.
-- **Consumer symlinks**: `.claude/skills` and `.opencode/skills` symlink to `skills/` as tool consumers; resolve linked sources before editing and never duplicate the canonical skill locally.
-- **Authorized publication**: pushing to publish requires explicit authorization; afterward, verify the remote revision and rendered GitHub profile, and report checks run plus evidence gaps.
-
-## Retrospective
-
-Record incident narratives in [Retrospective.md](Retrospective.md) (never invent incidents); promote recurring project constraints to `Invariants` above, cross-project lessons to global rules, and enforceable safeguards to checks or hooks.
+- **Canonical skill**: profile rules live in `nocoo/system` (`system1-github-profile`); local `skills/` is a non-authoritative legacy stub.
+- **Consumer symlinks**: `.claude/skills` and `.opencode/skills` symlink to `skills/`; resolve sources before editing and never duplicate skills.
+- **Authorized publication**: pushing requires explicit authorization; afterward verify the remote revision and rendered GitHub profile.
