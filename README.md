@@ -26,6 +26,7 @@
 
 ## Recent Projects
 
+- 🪶 **[quill](https://github.com/nocoo/quill)** - Native macOS menu-bar cloud dictation app with Dynamic Island and a diagnostic CLI
 - 🥝 **[kiwy](https://github.com/nocoo/kiwy)** - Local-first self-hosted STT & TTS model management platform and OpenAI-compatible loopback gateway
 - 🐦 **[larky](https://github.com/nocoo/larky)** - Universal Azure AI Identity-Translating Gateway
 - 🐆 **[speedo](https://github.com/nocoo/speedo)** - Local-first dual-track ASR evaluation, statistical comparison and audio diagnostic workbench
