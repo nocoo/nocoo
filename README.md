@@ -26,6 +26,9 @@
 
 ## Recent Projects
 
+- 🪟 **[veil](https://github.com/nocoo/veil)** - Native macOS menu-bar real-time subtitle translation overlay
+- 🧱 **[loft](https://github.com/nocoo/loft)** - Native macOS port, process-tree and dual-mode service manager
+- 🦜 **[myna](https://github.com/nocoo/myna)** - Real-time simultaneous speech translation workbench for YouTube videos powered by Gemini 4 Live
 - 🪶 **[quill](https://github.com/nocoo/quill)** - Native macOS menu-bar cloud dictation app with Dynamic Island and a diagnostic CLI
 - 🥝 **[kiwy](https://github.com/nocoo/kiwy)** - Local-first self-hosted STT & TTS model management platform and OpenAI-compatible loopback gateway
 - 🐦 **[larky](https://github.com/nocoo/larky)** - Universal Azure AI Identity-Translating Gateway
